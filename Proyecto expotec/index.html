@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revista Digital Interactive | Grupo #3</title>
+    <!-- Iconos y Tipografía Profesional -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- ENLACE AL ARCHIVO DE ESTILOS (style.css) -->
+    <link rel="style.css" href="">
+</head>
+<body>
+
+    <!-- Encabezado de la Revista -->
+    <header class="magazine-header">
+        <div class="header-top">
+            <span class="issue-number">EDICIÓN N° 5 — MAYO 2026</span>
+            <span class="group-tag">GRUPO #3 · ZURY MARBELLA</span>
+        </div>
+        <h1 class="magazine-title">MULTIVERSE</h1>
+        <p class="magazine-subtitle">Explorando la fusión entre Cultura, Sociedad y Tecnología Futura</p>
+        
+        <!-- Barra de Navegación Interactiva -->
+        <nav class="nav-tabs">
+            <button class="tab-btn active" onclick="switchTab('editorial')">Editorial</button>
+            <button class="tab-btn" onclick="switchTab('tecnologia')">Tecnología</button>
+            <button class="tab-btn" onclick="switchTab('sociedad')">Sociedad</button>
+            <button class="tab-btn" onclick="switchTab('cultura')">Cultura</button>
+            <button class="tab-btn" onclick="switchTab('entretenimiento')">Entretenimiento</button>
+        </nav>
+    </header>
+
+    <!-- Contenedor Principal de Secciones -->
+    <main class="magazine-content">
+
+        <!-- SECCIÓN 1: EDITORIAL -->
+        <section id="editorial" class="tab-content active">
+            <div class="editorial-grid">
+                <div class="editorial-text">
+                    <span class="section-label">Apertura</span>
+                    <h2>El Reto de la Coexistencia Digital</h2>
+                    <p class="drop-cap">Bienvenidos a la quinta edición de nuestra revista interactiva. En esta entrega, coordinada con mucho esfuerzo por el Equipo #3, nos sumergimos de lleno en los contrastes de nuestro siglo: cómo la frialdad de la tecnología moderna se abraza con la calidez de nuestras expresiones culturales más tradicionales.</p>
+                    <p>La producción multimedia de este número representa nuestra propuesta más ambiciosa hasta la fecha. A través de artículos dinámicos, formatos de audio envolventes y recursos visuales, les invitamos a cuestionar, interactuar y redescubrir el entorno social que estamos construyendo juntos.</p>
+                    <div class="author-signature">
+                        <p><strong>Zury Marbella</strong></p>
+                        <p class="role">Directora Editorial — Grupo #3</p>
+                    </div>
+                </div>
+                <div class="editorial-visual">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200" alt="Espacio de trabajo digital creativo">
+                    <div class="visual-badge">Ambitious Multimedia Match</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: TECNOLOGÍA (Incluye Video Original) -->
+        <section id="tecnologia" class="tab-content">
+            <div class="section-header">
+                <span class="section-label">Sección 01</span>
+                <h2>Tecnología: Inteligencia Artificial en el Día a Día</h2>
+            </div>
+            <div class="article-layout">
+                <div class="main-article-text">
+                    <p>La automatización ya no es un concepto de ciencia ficción. Hoy en día altera silenciosamente desde cómo elegimos la música que escuchamos en la mañana hasta los métodos avanzados de diagnóstico médico en grandes hospitales.</p>
+                    <!-- Video Integrado -->
+                    <div class="video-container">
+                        <video controls poster="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1200">
+                            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                            Tu navegador no soporta videos HTML5.
+                        </video>
+                        <div class="media-caption"><i class="fa-solid fa-video"></i> <strong>Video Exclusivo:</strong> Detrás de los algoritmos y redes neuronales modernos.</div>
+                    </div>
+                    <p>El verdadero desafío radica en entender el impacto ético de estas herramientas y asegurar que los desarrollos del mañana respeten la diversidad humana.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: SOCIEDAD (Incluye Podcast Original) -->
+        <section id="sociedad" class="tab-content">
+            <div class="section-header">
+                <span class="section-label">Sección 02</span>
+                <h2>Sociedad: Redes Conectadas, Mentes Aisladas</h2>
+            </div>
+            <div class="podcast-feature">
+                <div class="podcast-info">
+                    <h3>Podcast Especial: Conexión Humana</h3>
+                    <p>Hablamos a fondo con sociólogos y psicólogos juveniles sobre cómo las interacciones a través de pantallas están reconfigurando el concepto tradicional de amistad y empatía en las nuevas generaciones.</p>
+                    
+                    <!-- Reproductor de Podcast Estilizado -->
+                    <div class="audio-player">
+                        <div class="audio-info-mini">
+                            <i class="fa-solid fa-microphone-lines mic-icon"></i>
+                            <div>
+                                <span class="track-title">Episodio 5: La paradoja de la hiperconectividad</span>
+                                <span class="track-duration">Duración: 12 mins</span>
+                            </div>
+                        </div>
+                        <audio controls>
+                            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                            Tu navegador no soporta audios HTML5.
+                        </audio>
+                    </div>
+                </div>
+                <div class="podcast-image">
+                    <img src="https://images.unsplash.com/photo-1610116306796-6ebd30d79143?q=80&w=800" alt="Grabación de podcast en vivo">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: CULTURA (Incluye Galería Dinámica Interactiva) -->
+        <section id="cultura" class="tab-content">
+            <div class="section-header">
+                <span class="section-label">Sección 03</span>
+                <h2>Cultura: Expresiones que Resisten al Tiempo</h2>
+            </div>
+            <p class="section-intro-text">Un recorrido fotográfico por los festivales artísticos, vestimentas y monumentos tradicionales que se niegan a ser olvidados frente al avance de la globalización cultural acelerada.</p>
+            
+            <!-- Galería Interactiva -->
+            <div class="gallery-wrapper">
+                <div class="gallery-main">
+                    <img id="galleryViewer" src="https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=1200" alt="Festival cultural">
+                    <p id="galleryCaption" class="gallery-caption">Tradiciones vivas: Fiestas cromáticas urbanas.</p>
+                </div>
+                <div class="gallery-thumbs">
+                    <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=400" alt="Festival de luces tradicionales" class="thumb active" onclick="changePhoto(this, 'Tradiciones vivas: Fiestas cromáticas urbanas.')">
+                    <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=400" alt="Expresiones artísticas abstractas" class="thumb" onclick="changePhoto(this, 'Arte Libre: Colores y texturas en la pintura contemporánea.')">
+                    <img src="https://images.unsplash.com/photo-1513829092301-c78994677aa7?q=80&w=400" alt="Arquitectura clásica" class="thumb" onclick="changePhoto(this, 'Estructuras eternas: Monumentos emblemáticos e historia.')">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: ENTRETENIMIENTO (Elemento Interactivo: Encuesta Real) -->
+        <section id="entretenimiento" class="tab-content">
+            <div class="section-header">
+                <span class="section-label">Sección 04</span>
+                <h2>Entretenimiento: Tendencias Multimedia & Ocio</h2>
+            </div>
+            
+            <div class="entertainment-grid">
+                <div class="ent-article">
+                    <h3>¿Cuál es el futuro del Streaming de Contenido?</h3>
+                    <p>Las plataformas cambian velozmente sus formatos de suscripción. El auge del contenido interactivo en vivo y los videojuegos en la nube marcan el inicio de una era de entretenimiento completamente inmersiva.</p>
+                </div>
+                
+                <!-- Encuesta de Opinión Interactiva -->
+                <div class="interactive-poll-box">
+                    <div class="poll-header">
+                        <i class="fa-solid fa-square-poll-vertical"></i>
+                        <h4>Encuesta Interactiva del Lector</h4>
+                    </div>
+                    <p class="poll-question">¿Qué formato multimedia consumes más tiempo durante la semana?</p>
+                    
+                    <div id="pollOptions" class="poll-options">
+                        <button class="poll-opt-btn" onclick="submitVote('videos')">
+                            <span>Videos Cortos (TikTok/Reels)</span>
+                            <span class="vote-percentage" id="pct-videos"></span>
+                        </button>
+                        <button class="poll-opt-btn" onclick="submitVote('podcasts')">
+                            <span>Podcasts y Audio de Larga Duración</span>
+                            <span class="vote-percentage" id="pct-podcasts"></span>
+                        </button>
+                        <button class="poll-opt-btn" onclick="submitVote('streaming')">
+                            <span>Series y Películas por Streaming</span>
+                            <span class="vote-percentage" id="pct-streaming"></span>
+                        </button>
+                    </div>
+                    <p id="pollFeedback" class="poll-feedback-text"></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="magazine-footer">
+        <p>&copy; 2026 Revista Digital Interactiva - Proyecto de Seminario</p>
+        <p class="credits">Diseñado con dedicación por <strong>Grupo #3: Zury Marbella</strong> y equipo</p>
+    </footer>
+
+    <!-- Enlace al motor interactivo de JavaScript -->
+    <script src="/Js/script.js"></script>
+</body>
+</html>
